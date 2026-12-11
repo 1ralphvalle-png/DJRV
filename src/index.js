@@ -16,7 +16,7 @@ const PAGE = `<!DOCTYPE html>
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
-<title>Salsa Kings Music</title>
+<title>RV DJ</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@700&family=Fira+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--red:#C80000;--gold:#C89632;--gold2:#F0BC2B;--bg:#0B0B10;--gray:#16161D;--line:#2A2A35;--muted:#9A9AA8;--card:#14141C;--text:#F4EFE6}
@@ -172,7 +172,7 @@ input[type=range]{accent-color:var(--gold2)}
 </style></head>
 <body>
 <header>
-  <div class="brand">SALSA KINGS <span>MUSIC</span></div>
+  <div class="brand">RV <span>DJ</span></div>
   <div class="icons">
     <button onclick="toggleDrawer()" aria-label="Options">⚙️</button>
   </div>
@@ -2975,7 +2975,7 @@ function closeLab() {
 labCanvasWire();
 </script></body></html>
 `;
-const SW_JS = `/* Salsa Kings offline player: app shell only. Songs are cached by the
+const SW_JS = `/* RV DJ offline player: app shell only. Songs are cached by the
 page itself (Cache Storage) so playback can use blob URLs offline;
 the service worker deliberately does NOT cache /api/media. */
 var SHELL = 'salsa-music-shell-v1';
@@ -2999,8 +2999,8 @@ self.addEventListener('fetch', function (e) {
 });
 `;
 const MANIFEST = `{
-  "name": "Salsa Kings Music",
-  "short_name": "Salsa Music",
+  "name": "RV DJ",
+  "short_name": "RV DJ",
   "display": "standalone",
   "background_color": "#C80000",
   "theme_color": "#C80000",

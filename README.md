@@ -1,4 +1,4 @@
-# Salsa Kings DJ Cutter
+# RV DJ Cutter
 
 A browser-based DJ cutter and music player, built for cutting dance tracks
 down to the part that matters — intro, break, ending — and joining pieces
@@ -91,4 +91,4 @@ Open an issue or PR for any of these, or bring your own:
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Ralph Valle (Salsa Kings).
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Ralph Valle.
