@@ -1,0 +1,19 @@
+# Copy to wrangler.toml and fill in YOUR values. Never commit wrangler.toml.
+name = "salsa-kings-dj-cutter"
+main = "src/index.js"
+compatibility_date = "2026-10-25"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+[[kv_namespaces]]
+binding = "MUSIC_PLAYER_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# Optional: your own catalog/content service as a service binding
+# [[services]]
+# binding = "CONTENT"
+# service = "your-content-service"
+
+[vars]
+MEDIA_BASE_URL = "https://your-media-host.example.com/music/"
+STREAM_GATE_URL = "https://your-stream-gate.example.com"
+# STREAM_GATE_TOKEN is a secret: npx wrangler secret put STREAM_GATE_TOKEN

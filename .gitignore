@@ -1,0 +1,23 @@
+# secrets / local config — never commit
+.dev.vars
+.env
+.env.*
+wrangler.toml
+*.token
+*secret*
+*credentials*
+
+# tooling
+node_modules/
+.wrangler/
+dist/
+.DS_Store
+
+# music / personal media — bring your own library
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+media/
+library/

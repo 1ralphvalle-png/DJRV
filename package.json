@@ -1,0 +1,12 @@
+{
+  "name": "salsa-kings-dj-cutter",
+  "version": "1.0.0",
+  "description": "Browser DJ cutter and music player: two-deck cut, join, fade, play-through, sound effects, share.",
+  "main": "src/index.js",
+  "license": "MIT",
+  "author": "Ralph Valle (Salsa Kings)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}
